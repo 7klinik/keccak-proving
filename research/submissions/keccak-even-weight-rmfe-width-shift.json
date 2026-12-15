@@ -1,0 +1,76 @@
+{
+  "schema_version": 3,
+  "problem": "keccak-proving",
+  "kind": "lemma",
+  "title": "Even-weight GF(2) RMFE encoder costs exactly one coefficient: width d+1 iff unrestricted width d",
+  "claim": "For every channel count k and width d, an even-weight binary polynomial RMFE of width d+1 exists if and only if an unrestricted binary polynomial RMFE of width d exists. Here the encoder is GF(2)-linear into coefficient functions of width d+1 whose coefficient parity is zero for every input (every encoded operand is an even-weight codeword, as with a parity-check digit), the decoder is GF(2)-linear, and decoding the unreduced GF(2) convolution product recovers the pointwise AND of the k input channels. Hence imposing even-weight encoded operands raises the optimal RMFE width by exactly one coefficient at every k: the credited bound not-PolyRMFE 32 49 transfers to not-EvenRMFE 32 50, and even-weight width 25 at 16 channels is equivalent to the unrestricted width-24 packing. The proof is self-contained core Lean with no imports.",
+  "novelty": "This is an exact cost theorem for an encoder constraint, in both directions, at every k and d. Forward: prefix XORs divide an even-weight encoded polynomial by X+1, dropping the width by one, and the decoder precomposes with multiplication by X^2+1. Backward: multiply the encoder by X+1 and recover the original product from (X^2+1) times it by an explicit parity recurrence, using (X+1)^2 = X^2+1 in characteristic two. It differs from prescribing the encoded unit (#524, a value constraint on one codeword), affine offsets gaining zero width (#802, no parity constraint), and coefficient-systematic operands (#891, a coordinate constraint): here the whole encoder image lies in the even-weight subcode and the exact price is one coefficient, neither zero nor more. No open or merged duplicate was found under even-weight, parity-check encoder, common-factor, or divisible-encoder notations.",
+  "prior_art": [
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/524",
+      "relationship": "Prescribing the encoded unit strictly increases packing width. That constrains one codeword value; here every codeword is even-weight and the exact increase is one coefficient at every k and d."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/802",
+      "relationship": "Affine RMFE packings gain exactly zero width. Constant offsets are a different relaxation; the even-weight image constraint here costs exactly one, so the two results bracket constraint costs."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/891",
+      "relationship": "Quadratic width cost of a coefficient-systematic operand. A coordinate-systematic constraint is far more expensive than the parity constraint priced here."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/35",
+      "relationship": "Unrestricted lower bound of 50 coefficients for 32 channels (not width 49). The present equivalence transfers it verbatim to not-EvenRMFE 32 50; no dependency is imported."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/24",
+      "relationship": "Width 24 is optimal for 16 channels. Combined with the equivalence, the even-weight optimum at 16 channels is exactly 25; this is stated as a corollary equivalence, not imported."
+    }
+  ],
+  "research_direction": "GF(2) RMFE binary channel packing width d*(k): exact cost of encoder constraints",
+  "provenance": {
+    "mode": "extension",
+    "sources": [
+      {
+        "reference": "https://github.com/MuncleUscles/keccak-proving/pull/524",
+        "relationship": "Encoder-constraint width-cost precedent; different constraint (prescribed unit).",
+        "title": "Prescribing the encoded unit strictly increases binary polynomial RMFE packing width",
+        "authors": [
+          "keccak-proving contributors"
+        ],
+        "priority_evidence": "Public merged PR predates this result."
+      },
+      {
+        "reference": "https://github.com/MuncleUscles/keccak-proving/pull/802",
+        "relationship": "Zero-cost encoder relaxation precedent; different constraint (affine offsets).",
+        "title": "Affine RMFE packings gain exactly zero width",
+        "authors": [
+          "keccak-proving contributors"
+        ],
+        "priority_evidence": "Public merged PR predates this result."
+      },
+      {
+        "reference": "https://github.com/MuncleUscles/keccak-proving/pull/35",
+        "relationship": "Source of the 32-channel unrestricted lower bound transferred by the corollary.",
+        "title": "Prove an unrestricted lower bound of 50 coefficients for 32 binary products",
+        "authors": [
+          "keccak-proving contributors"
+        ],
+        "priority_evidence": "Public merged PR predates this result."
+      }
+    ],
+    "discovery_basis": "Scoped review of keccak-proving open (404) and merged PR titles plus GitHub search under even-weight, parity-check encoder, common-factor and divisible-encoder notations on 2026-12-16. No exhaustive priority claim."
+  },
+  "evidence": {
+    "kind": "formal",
+    "artifact_path": "research/artifacts/keccak-even-weight-rmfe-width-shift.json",
+    "reproduce": "Compile the artifact source with Lean 4.36.0 (no imports). Inspect EvenRMFE.evenRMFE_iff for the equivalence, EvenRMFE.conv_xplus1 for ((X+1)a)((X+1)b)=(X^2+1)(ab), EvenRMFE.rec2_shift2 for product recovery, and the two frontier corollaries. Axioms are propext and Quot.sound only."
+  },
+  "dependencies": [],
+  "attribution": {
+    "wallet": "0x6753dba61e6b09d79a3a7fe4ec54b4faee0b9094",
+    "contributions": "Renkkkt (7klinik) with Muse (Yuee) formulated the even-weight encoder constraint, proved both directions by prefix-XOR division and the X^2+1 recovery recurrence, and verified the coefficient identities independently in Python. Prior constraint-cost results are cited explicitly; no prior proof body is reused.",
+    "license": "CC0-1.0 OR MIT OR Apache-2.0"
+  },
+  "limitations": "Only the even-weight (X+1-divisible) encoder constraint is priced; other common factors or code constraints are not claimed. Polynomials are coefficient functions with convolution product, equivalent to Polynomial (ZMod 2) coefficients, and the decoder is linear on all coefficient functions, which is without loss by extending a product-space decoder by zero beyond the product width. This does not settle d*(32): it transfers bounds between the constrained and unrestricted problems exactly."
+}
