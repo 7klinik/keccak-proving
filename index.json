@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact wiring frontier of Keccak chi row: twenty wires minimum in depth-one AND model (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1472-c30e325d6793-d08a1c805682.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49451300421",
-      "updatedAt": "2026-12-15T10:00:17.553Z",
+      "updatedAt": "2026-12-15T10:00:21.810Z",
       "commentId": 7706342849,
       "githubAuthorId": 282559022,
       "prCreatedAt": "2026-12-14T16:32:07Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T10:00:21.810Z"
     },
     {
       "id": "pr-1485-ff210fb0e460-3eebecc22df2",
