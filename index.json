@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exterior/Clifford binary RMFE capacity is exactly one channel at every width, even nonlinearly (EthLib-anchored compact formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1619-823de476d51c-79c35b65d5ea.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49593958849",
-      "updatedAt": "2026-12-15T17:55:16.171Z",
+      "updatedAt": "2026-12-15T17:55:20.345Z",
       "commentId": 7717449731,
       "githubAuthorId": 280343310,
       "prCreatedAt": "2026-12-14T21:26:26Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T17:55:20.345Z"
     },
     {
       "id": "pr-1616-d5ed00cfd445-4a5ca527b6e3",
