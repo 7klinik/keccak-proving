@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Kronecker quiver RMFE exact classification over EthLib Keccak state bits: two channels at every arrow count, three impossible (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1358-a14f3dcc4a00-da3ef495a9ab.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49451300421",
-      "updatedAt": "2026-12-15T08:10:08.678Z",
+      "updatedAt": "2026-12-15T08:10:14.436Z",
       "commentId": 7727361700,
       "githubAuthorId": 280570531,
       "prCreatedAt": "2026-12-14T15:30:51Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T08:10:14.436Z"
     },
     {
       "id": "pr-1294-57331d9ad52c-14f8fe4c8ba8",
