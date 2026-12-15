@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact row-local parity-batching frontier for Keccak chi zerocheck residuals",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1361-0c33237ce844-8740174db826.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49451300421",
-      "updatedAt": "2026-12-15T08:11:36.203Z",
+      "updatedAt": "2026-12-15T08:11:40.795Z",
       "commentId": 7724216792,
       "githubAuthorId": 283381782,
       "prCreatedAt": "2026-12-14T15:31:22Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T08:11:40.795Z"
     },
     {
       "id": "pr-1358-a14f3dcc4a00-da3ef495a9ab",
