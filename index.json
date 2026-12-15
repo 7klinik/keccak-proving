@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact single-erasure-robust AND frontier of EthLib Keccak chi: 1920 dedicated AND helpers",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1796-1142f6f0955f-f95dba0138a9.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49467356064",
-      "updatedAt": "2026-12-15T12:11:44.640Z",
+      "updatedAt": "2026-12-15T12:11:49.554Z",
       "commentId": 7724075451,
       "githubAuthorId": 280344643,
       "prCreatedAt": "2026-12-15T04:57:55Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T12:11:49.554Z"
     },
     {
       "id": "pr-1544-f0a576464138-66988706c45b",
