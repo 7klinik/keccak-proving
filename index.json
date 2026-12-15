@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Keccak-256 sponge capacity query budget: 2^192 queries close at 128-bit, 2^193 exceed the pair term",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1660-fd80381bff6f-e88ce161ceaf.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49593958849",
-      "updatedAt": "2026-12-15T18:55:32.143Z",
+      "updatedAt": "2026-12-15T18:55:37.038Z",
       "commentId": 7727766177,
       "githubAuthorId": 346366625,
       "prCreatedAt": "2026-12-14T22:57:16Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T18:55:37.038Z"
     },
     {
       "id": "pr-1644-d03cea6dc1ab-12cc5d9e6b98",
