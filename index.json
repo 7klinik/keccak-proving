@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Cross-neighbour Keccak chi costs exactly five AND gates per row per direction, ten jointly: no sharing saving",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1444-e8093e344e8e-cf54bd7eba61.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49451300421",
-      "updatedAt": "2026-12-15T08:35:19.008Z",
+      "updatedAt": "2026-12-15T08:35:23.168Z",
       "commentId": 7706325509,
       "githubAuthorId": 280255806,
       "prCreatedAt": "2026-12-14T16:05:26Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T08:35:23.168Z"
     },
     {
       "id": "pr-1442-02de891cf560-6cee4f63a217",
