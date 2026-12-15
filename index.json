@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Full-width binary inner-product packing forces parity decoding and dual linear encoders",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1492-52e30933e2b8-6d302a071b56.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49451322142",
-      "updatedAt": "2026-12-15T10:21:51.776Z",
+      "updatedAt": "2026-12-15T10:21:57.004Z",
       "commentId": 7706776570,
       "githubAuthorId": 135990462,
       "prCreatedAt": "2026-12-14T16:47:47Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T10:21:57.004Z"
     },
     {
       "id": "pr-1497-f153fdd5091e-ff2e073f804d",
