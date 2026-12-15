@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Keccak SP 800-185 exact: ParallelHash final framing, no SHAKE degeneration for empty S, S/H/L determined (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1493-3423eae06953-f3820cd72125.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49451322142",
-      "updatedAt": "2026-12-15T10:24:27.061Z",
+      "updatedAt": "2026-12-15T10:24:31.860Z",
       "commentId": 7706705434,
       "githubAuthorId": 279849387,
       "prCreatedAt": "2026-12-14T16:48:34Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T10:24:31.860Z"
     },
     {
       "id": "pr-1499-433da589e4b1-2172b51ddca4",
