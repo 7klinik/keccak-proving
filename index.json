@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "Four full Keccak-f[1600] rounds at depth four require 2,784 AND gates via a degree-1,024 lane product",
       "status": "credited",
-      "points": "520",
+      "points": "564",
       "walletTotalPoints": {
         "impact_points": "0",
         "initial_points": "1128",
@@ -35,15 +35,15 @@
       "awardBudget": "650",
       "initialPaid": "520",
       "impactReserve": "130",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "44",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-1609-f16af7465add-a040e2ea412f",
-        "status": "provisional",
+        "status": "settled",
         "budget": 130,
         "band_points": 43,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "86",
+        "returned_points": "44",
         "allocations": [
           {
             "band": 2,
@@ -60,7 +60,7 @@
       ],
       "report": "reports/pr-1609-f16af7465add-a040e2ea412f.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49593958849",
-      "updatedAt": "2026-12-15T17:56:39.329Z",
+      "updatedAt": "2026-12-15T17:56:45.586Z",
       "commentId": 7714492776,
       "githubAuthorId": 57105473,
       "prCreatedAt": "2026-12-14T21:12:11Z",
