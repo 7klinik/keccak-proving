@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact confusion-coefficient frontier of Keccak chi: variance k/2 to 3k/2 over k rows, extremal differences characterized",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1474-07905d5f9efe-ebde9797923d.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49451322142",
-      "updatedAt": "2026-12-15T10:06:58.863Z",
+      "updatedAt": "2026-12-15T10:07:03.577Z",
       "commentId": 7715331814,
       "githubAuthorId": 279849019,
       "prCreatedAt": "2026-12-14T16:33:03Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T10:07:03.577Z"
     },
     {
       "id": "pr-1472-c30e325d6793-d08a1c805682",
