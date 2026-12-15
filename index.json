@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact ReLU width of the Keccak chi layer is 5n: 1600 hidden units for the full layer, no fewer even with skip connections (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1766-b2e4bdb0d127-a8264d02408b.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49502748224",
-      "updatedAt": "2026-12-15T13:53:34.107Z",
+      "updatedAt": "2026-12-15T13:53:38.575Z",
       "commentId": 7722831639,
       "githubAuthorId": 283393299,
       "prCreatedAt": "2026-12-15T03:54:51Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T13:53:38.575Z"
     },
     {
       "id": "pr-1618-a13e8ef3d68c-0d356ca29172",
