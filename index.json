@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Keccak FIPS 203 exact: ML-KEM Fujisaki-Okamoto implicit rejection and key framing (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1544-f0a576464138-66988706c45b.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49475274322",
-      "updatedAt": "2026-12-15T12:37:22.259Z",
+      "updatedAt": "2026-12-15T12:37:26.805Z",
       "commentId": 7708806906,
       "githubAuthorId": 279849387,
       "prCreatedAt": "2026-12-14T18:00:42Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T12:37:26.805Z"
     },
     {
       "id": "pr-1558-4761763293e8-5b73ec79ac74",
