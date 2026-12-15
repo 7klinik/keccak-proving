@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Asymmetric Jordan spin-factor RMFE exact frontier: two encoders pack three Keccak AND channels, four impossible at every vector dimension",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1382-4f0886f09c03-53cb66ed6a43.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49451300421",
-      "updatedAt": "2026-12-15T08:13:08.113Z",
+      "updatedAt": "2026-12-15T08:13:12.472Z",
       "commentId": 7708252414,
       "githubAuthorId": 283517659,
       "prCreatedAt": "2026-12-14T15:37:12Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T08:13:12.472Z"
     },
     {
       "id": "pr-1361-0c33237ce844-8740174db826",
