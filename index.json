@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Cyclic-convolution bilinear RMFE width is exactly the rank: reduced product folding buys nothing",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1508-57e3ea1d3832-add594f2825d.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49451322142",
-      "updatedAt": "2026-12-15T11:05:54.852Z",
+      "updatedAt": "2026-12-15T11:06:00.255Z",
       "commentId": 7707206435,
       "githubAuthorId": 279673904,
       "prCreatedAt": "2026-12-14T17:01:43Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T11:06:00.255Z"
     },
     {
       "id": "pr-1505-0753e596eed5-0605504630e4",
