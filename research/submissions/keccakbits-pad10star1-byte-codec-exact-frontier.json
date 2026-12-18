@@ -1,0 +1,50 @@
+{
+  "schema_version": 3,
+  "problem": "keccak-proving",
+  "kind": "lemma",
+  "title": "EthLib KeccakBits pad10*1 exact frontier: injective byte-bit codec, shortest padding with true bits exactly at both ends, absorb leaves capacity unchanged",
+  "claim": "Exact pad10*1 frontier for the pinned EthLib KeccakBits model (EthLib.Cryptography.Proofs.Models.KeccakBits, EthLib 212d502f4cdecf59985e427a7c31e5a623be5416), theorem Contribution.result, eight clause groups. (1) byteBits gives every byte exactly 8 bits, bit i being testBit i (least significant first, FIPS 202 Appendix B.1). (2) byteBits is injective. (3) messageBits of a message has exactly 8*size bits. (4) For every positive rate and message length len, padding rate len has exact length 2+(rate-(len+2)%rate)%rate, between 2 and rate+1 inclusive; len plus that length is a multiple of rate; no shorter length m>=2 aligns len+m to a multiple of rate, so this padding is the unique shortest pad10*1 alignment; and its true bits are exactly at position 0 and at the last position. (5) padded rate msg is messageBits msg followed by that padding, its length is a multiple of rate, and its first 8*size bits are exactly the message bits. (6) paddedBlock reads exactly the corresponding rate-sized slice of the padded message. (7) absorb flips exactly the state bits with index below the rate by XOR with the block bit and leaves every capacity bit with index at or above the rate unchanged. (8) At the Keccak-256 rate 1088 the padded length is a multiple of 1088 and the padding length is between 2 and 1089 inclusive.",
+  "novelty": "Checked live 2026-12-19: full-text PR search in MuncleUscles/keccak-proving returned zero PRs for byteBits, zero for messageBits, zero for the exact slug, and zero for byteBits+padding; 386 open PR titles and 482 merged submission slugs on research contain no byte-bit codec or bit-level padding minimality/support law. Neighbours are different statements: open #2197 is alignment and injectivity of an abstract pad10*1 on bitstrings (not the pinned KeccakBits byteBits/messageBits/padding definitions, no exact length formula, minimality or true-bit support), open #2225 is byte-level paddingByte support (0x81/0x01/0x80), open #2109 is the absorb fiber law and open #2243 squeeze aliasing; none states the byte codec injectivity, the exact shortest-padding length with both-end support, or the padded prefix/block-slice characterization proved here.",
+  "prior_art": [
+    {
+      "reference": "https://github.com/ethereum/EthLib/blob/212d502f4cdecf59985e427a7c31e5a623be5416/EthLib/Cryptography/Proofs/Models/KeccakBits.lean",
+      "relationship": "Pinned definitions State, byteBits, messageBits, padding, padded, index, Block, paddedBlock and absorb proved about, without changing them."
+    },
+    {
+      "reference": "FIPS 202 section 5.1 Algorithm 9 (pad10*1) and Appendix B.1 (bit order within bytes)",
+      "relationship": "Source of the padding rule and least-significant-first byte bit order that the pinned KeccakBits model transcribes."
+    },
+    {
+      "reference": "MuncleUscles/keccak-proving open PR #2197 (keccak-pad101-injectivity) and open PR #2225 (paddingByte support)",
+      "relationship": "Nearest neighbours: abstract pad10*1 alignment/injectivity and byte-level paddingByte support. This result is the pinned bit-model exact length/minimality/support law plus the injective byte-bit codec and padded block slicing."
+    }
+  ],
+  "research_direction": "Keccak pad10*1 at bit level: exact shortest padding, true-bit support, and byte-bit codec for the EthLib KeccakBits model.",
+  "provenance": {
+    "mode": "formalization",
+    "sources": [
+      {
+        "reference": "https://github.com/ethereum/EthLib/blob/212d502f4cdecf59985e427a7c31e5a623be5416/EthLib/Cryptography/Proofs/Models/KeccakBits.lean",
+        "title": "Pinned source",
+        "authors": [
+          "EthLib contributors"
+        ],
+        "relationship": "Pinned KeccakBits byteBits/messageBits/padding/padded/index/paddedBlock/absorb definitions proved about.",
+        "priority_evidence": "Pinned commit 212d502f4cdecf59985e427a7c31e5a623be5416 predates this submission; definitions read verbatim from the pinned source on 2026-12-19."
+      }
+    ],
+    "discovery_basis": "Exact frontier of untouched pinned KeccakBits symbols (byteBits and messageBits, zero full-text PR hits), found by searching open PR titles, merged submission slugs and full-text PR search, after discarding touched neighbours (piTarget/piSource cycle structure, State.overwrite, unpad/trailingPaddingSize, toLEBytes/ofLEBytes, lfsrStep round-constant cycle, keccakP rounds)."
+  },
+  "evidence": {
+    "kind": "formal",
+    "artifact_path": "research/artifacts/keccakbits-pad10star1-byte-codec-exact-frontier.json",
+    "reproduce": "pnp check research/submissions/keccakbits-pad10star1-byte-codec-exact-frontier.json --lean with track-pinned tools (Policy v7, EthLib@212d502f). Imports: EthLib.Cryptography.Proofs.Models.KeccakBits. Selected theorem Contribution.result. The identical proof script was compiled locally with Lean 4.36.0 (--trust=0) against a core-Lean mock whose definitions are copied character-for-character from the pinned KeccakBits source, with axioms exactly propext, Classical.choice, Quot.sound; hosted preflight is the first compile against pinned EthLib itself."
+  },
+  "dependencies": [],
+  "attribution": {
+    "wallet": "0x6753dba61e6b09d79a3a7fe4ec54b4faee0b9094",
+    "license": "CC0-1.0 OR MIT OR Apache-2.0",
+    "contributions": "Selected the unclaimed byteBits/messageBits target after open-title, merged-slug and full-text deduplication across EthLib Keccak State/Steps/Rounds/Unpad/Lanes and KeccakBits symbols; designed the exact pad10*1 length, minimality and support statement with the byte-bit codec, padded slicing and absorb capacity clauses; wrote the Lean proof and verified the identical proof script locally against a core-Lean mock with verbatim pinned definitions. Work done by an AI coding agent operated by the account holder."
+  },
+  "limitations": "Characterizes the bit-level padding, byte-bit codec, padded block slicing and absorb capacity preservation of the pinned KeccakBits model only; it does not prove permutation security, sponge indifferentiability, or equivalence with the lane implementation, which neighbouring EthLib proofs cover. Rates are arbitrary positive bit rates, with Keccak-256 rate 1088 as a corollary clause."
+}
